@@ -1,0 +1,7 @@
+---
+services:
+  openldap-test:
+    build: .
+    image: ixs/openldap-test:latest
+    ports:
+      - "127.0.0.1:389:389"

@@ -1,0 +1,8 @@
+dn: cn=Test User,dc=example,dc=com
+cn: Test User
+sn: User
+givenName: Test
+mail: test@example.com
+objectClass: person
+objectClass: top
+
